@@ -18,5 +18,6 @@ be displayed immediately within the R Studio project.
 Parameters labeled as "Placeholders" are meant to represent
 variables that can be changed to better fit specific organisms.
 All parameters are free to be changed if the user wishes to do 
-so. 
+so. Full tables including all parameters used in this model 
+can be found in the supplementary materials. 
 ===========================================================
